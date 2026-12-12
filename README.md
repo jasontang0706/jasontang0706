@@ -19,3 +19,5 @@
 📧 [Email](mailto:jason.tang3@uwaterloo.ca)
 ---
 *Always believe that something wonderful is about to happen.* ✨
+
+![GitHub Stats](https://vercel.app)
