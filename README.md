@@ -1,4 +1,4 @@
-## Hey, I'm Jason! 👋
+## Nihao, I'm Jason! 👋
 
 💻 CS/BBA @ University of Waterloo  
 🏎️ Firmware Engineer @ Waterloo Formula Electric  
